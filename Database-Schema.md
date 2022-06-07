@@ -35,8 +35,8 @@ Ref: Spots.id < Reviews.spotId
 
 Table Reviews {
   id int [pk, increment]
-  userId int
-  spotId int
+  userId int [not null]
+  spotId int [not null]
   review text [not null]
   rating int
   createdAt timestamp
