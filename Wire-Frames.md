@@ -13,11 +13,16 @@
 ## User Selection
 ![Screen Shot 2022-06-06 at 9 38 50 PM](https://user-images.githubusercontent.com/66566925/172297212-46e7e90a-ad2b-4ed4-83fe-9423690db832.png)
 
-## Account Page
+## Account Page/See your Reviews
 ![Screen Shot 2022-06-07 at 12 06 19 AM](https://user-images.githubusercontent.com/66566925/172328659-8ab95cee-0546-4875-8adc-e7c8f1ce8087.png)
 
-## Manage Spots
+## Manage Your Spots
+![Screen Shot 2022-06-07 at 1 07 53 AM](https://user-images.githubusercontent.com/66566925/172329558-f2d8572e-1928-4079-a298-d9a17e59b0c8.png)
 
+## Edit Spot
+![Screen Shot 2022-06-07 at 12 46 21 AM](https://user-images.githubusercontent.com/66566925/172329815-4145f231-ca3b-449c-b381-3c05ab985f88.png)
 
+## Spot page
+![Screen Shot 2022-06-07 at 1 02 01 AM](https://user-images.githubusercontent.com/66566925/172328869-ead16f44-2bec-41aa-a90d-a92c9f1d6fe7.png)
 
-
+## Reviews
