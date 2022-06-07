@@ -26,3 +26,5 @@
 ![Screen Shot 2022-06-07 at 1 02 01 AM](https://user-images.githubusercontent.com/66566925/172328869-ead16f44-2bec-41aa-a90d-a92c9f1d6fe7.png)
 
 ## Reviews
+![Screen Shot 2022-06-07 at 1 15 32 AM](https://user-images.githubusercontent.com/66566925/172330987-11cfa12c-1fcd-4404-a1de-8be0a1844227.png)
+
