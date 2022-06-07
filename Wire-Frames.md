@@ -14,9 +14,10 @@
 ![Screen Shot 2022-06-06 at 9 38 50 PM](https://user-images.githubusercontent.com/66566925/172297212-46e7e90a-ad2b-4ed4-83fe-9423690db832.png)
 
 ## Account Page
-![Screen Shot 2022-06-06 at 9 53 31 PM](https://user-images.githubusercontent.com/66566925/172298821-deaf543a-1aa3-400c-8fa3-70e850b47c19.png)
+![Screen Shot 2022-06-07 at 12 06 19 AM](https://user-images.githubusercontent.com/66566925/172328659-8ab95cee-0546-4875-8adc-e7c8f1ce8087.png)
 
 ## Manage Spots
+
 
 
 
