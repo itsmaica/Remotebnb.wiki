@@ -1,1 +1,22 @@
-test
+## Splash Landing Page
+![Screen Shot 2022-06-06 at 9 21 19 PM](https://user-images.githubusercontent.com/66566925/172295366-532a83ca-d1a2-477e-8930-27085a25b617.png)
+
+## Login Up
+![Screen Shot 2022-06-06 at 9 30 29 PM](https://user-images.githubusercontent.com/66566925/172296329-14a72fc9-c0d9-4136-8eeb-a4246c7b4331.png)
+
+## Sign in
+![Screen Shot 2022-06-06 at 9 34 16 PM](https://user-images.githubusercontent.com/66566925/172296721-87970f62-a042-4265-af32-9150245d710d.png)
+
+## Main Page
+![Screen Shot 2022-06-06 at 9 06 54 PM](https://user-images.githubusercontent.com/66566925/172293945-d5d1e171-691c-4c0b-b21f-cb984ca06f84.png)
+
+## User Selection
+![Screen Shot 2022-06-06 at 9 38 50 PM](https://user-images.githubusercontent.com/66566925/172297212-46e7e90a-ad2b-4ed4-83fe-9423690db832.png)
+
+## Account Page
+![Screen Shot 2022-06-06 at 9 53 31 PM](https://user-images.githubusercontent.com/66566925/172298821-deaf543a-1aa3-400c-8fa3-70e850b47c19.png)
+
+## Manage Spots
+
+
+
