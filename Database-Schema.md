@@ -1,11 +1,14 @@
-![Screen Shot 2022-06-06 at 5 15 53 PM](https://user-images.githubusercontent.com/66566925/172269947-5addeff4-2c18-447b-b31e-f3ba65bcee9d.png)
+![RemoteBnB](https://user-images.githubusercontent.com/66566925/172332555-ab2f0c67-a8b8-4ab4-a863-8cf532e23e22.png)
 
 ```
 Table Users {
   id int [pk, increment]
-  fullName varchar [not null]
+  profilePic varchar 
+  firstName varchar [not null]
+  lastName varchar [not null]
   userName varchar [not null]
   email varchar [not null, unique]
+  reviews text 
   hashedPassword varchar [not null]
   createdAt timestamp
   updatedAt timestamp
@@ -16,23 +19,24 @@ Ref: Users.id < Reviews.userId
 
 Table Spots {
   id int [pk, increment]
-  description text [not null]
-  beds int
-  baths int
   userId int 
+  name varchar [not null]
+  description text [not null]
+  guests int [not null]
+  beds int [not null]
+  baths int [not null]
   address varchar [not null]
   city varchar [not null]
   state varchar [not null]
   country varchar [not null]
-  name varchar [not null]
   price decimal [not null]
   image varchar [not null]
   createdAt timestamp
   updatedAt timestamp
 }
-
 Ref: Spots.id < Reviews.spotId
 
+//Join Table
 Table Reviews {
   id int [pk, increment]
   userId int [not null]
