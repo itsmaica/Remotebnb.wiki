@@ -1,7 +1,9 @@
 Welcome to the Remote--Bnb wiki!
 
-[User Stories](/.User-Stories)
+[Database Schema](./Database-Schema)
 
 [Wireframes](./Wire-Frames)
 
-[Database Schema](./Database-Schema)
+[Feature List](./Feature-List)
+
+[User Stories](/.User-Stories)
