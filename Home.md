@@ -6,4 +6,4 @@ Welcome to the RemoteBnb wiki!
 
 [Feature List](./Feature-List)
 
-[User Stories](/.User-Stories)
+[User Stories](./User-Stories)
