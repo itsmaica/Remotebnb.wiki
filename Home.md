@@ -1,4 +1,4 @@
-Welcome to the Remote--Bnb wiki!
+Welcome to the RemoteBnb wiki!
 
 [Database Schema](./Database-Schema)
 
